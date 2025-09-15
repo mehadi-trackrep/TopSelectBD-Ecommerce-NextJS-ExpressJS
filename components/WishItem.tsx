@@ -105,7 +105,7 @@ const WishItem = ({
         )}
       </td>
       <td>
-        <button className="btn btn-xs bg-blue-500 text-white hover:text-blue-500 border border-blue-500 hover:bg-white hover:text-blue-500 text-sm">
+        <button className="btn btn-xs bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white hover:from-fancy-orange-600 hover:to-fancy-orange-700 border border-fancy-orange-500 hover:border-fancy-orange-700 text-sm shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300">
           <FaHeartCrack />
           <span
             className="max-sm:hidden"

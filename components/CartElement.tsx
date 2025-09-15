@@ -19,8 +19,8 @@ const CartElement = () => {
   return (
     <div className="relative">
             <Link href="/cart">
-              <FaCartShopping className="text-2xl text-black" />
-              <span className="block w-6 h-6 bg-blue-600 text-white rounded-full flex justify-center items-center absolute top-[-17px] right-[-22px]">
+              <FaCartShopping className="text-2xl text-fancy-orange-600" />
+              <span className="block w-6 h-6 bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white rounded-full flex justify-center items-center absolute top-[-17px] right-[-22px] shadow-fancy-orange">
                 { allQuantity }
               </span>
             </Link>

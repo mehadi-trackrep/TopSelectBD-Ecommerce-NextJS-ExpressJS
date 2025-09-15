@@ -44,3 +44,7 @@ export { default as StatsElement } from "./StatsElement";
 export { default as DashboardProductTable } from "./DashboardProductTable";
 export { default as AdminOrders } from "./AdminOrders";
 export { default as OrderItem } from "./OrderItem";
+export { default as FancyOrangeButton } from "./FancyOrangeButton";
+export { default as FancyProductItem } from "./FancyProductItem";
+export { default as FancyCategoryItem } from "./FancyCategoryItem";
+export { default as FancyHero } from "./FancyHero";

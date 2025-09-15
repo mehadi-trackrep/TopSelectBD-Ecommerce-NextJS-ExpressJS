@@ -18,16 +18,16 @@ const Pagination = () => {
   return (
     <div className="join flex justify-center py-16">
       <button
-        className="join-item btn btn-lg bg-blue-500 text-white hover:bg-white hover:text-blue-500"
+        className="join-item btn btn-lg bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white hover:bg-white hover:text-fancy-orange-500 shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300"
         onClick={() => decrementPage()}
       >
         «
       </button>
-      <button className="join-item btn btn-lg bg-blue-500 text-white hover:bg-white hover:text-blue-500">
+      <button className="join-item btn btn-lg bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white hover:bg-white hover:text-fancy-orange-500 shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300">
         Page {page}
       </button>
       <button
-        className="join-item btn btn-lg bg-blue-500 text-white hover:bg-white hover:text-blue-500"
+        className="join-item btn btn-lg bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white hover:bg-white hover:text-fancy-orange-500 shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300"
         onClick={() => incrementPage()}
       >
         »

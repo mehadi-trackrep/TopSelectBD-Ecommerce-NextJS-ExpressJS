@@ -73,10 +73,10 @@ const Header = () => {
   }, [session?.user?.email, wishlist.length]);
 
   return (
-    <header className="bg-white">
+    <header className="bg-white shadow-fancy-orange">
       <HeaderTop />
       {pathname.startsWith("/admin") === false && (
-        <div className="h-32 bg-white flex items-center justify-between px-16 max-[1320px]:px-16 max-md:px-6 max-lg:flex-col max-lg:gap-y-7 max-lg:justify-center max-lg:h-60 max-w-screen-2xl mx-auto">
+        <div className="h-32 bg-white flex items-center justify-between px-16 max-[1320px]:px-16 max-md:px-6 max-lg:flex-col max-lg:gap-y-7 max-lg:justify-center max-lg:h-60 max-w-screen-2xl mx-auto fade-in-down">
           <Link href="/">
             <img src="/logo v1 svg.svg" width={300} height={300} alt="singitronic logo" className="relative right-5 max-[1023px]:w-56" />
           </Link>
@@ -88,7 +88,7 @@ const Header = () => {
         </div>
       )}
       {pathname.startsWith("/admin") === true && (
-        <div className="flex justify-between h-32 bg-white items-center px-16 max-[1320px]:px-10  max-w-screen-2xl mx-auto max-[400px]:px-5">
+        <div className="flex justify-between h-32 bg-white items-center px-16 max-[1320px]:px-10  max-w-screen-2xl mx-auto max-[400px]:px-5 shadow-fancy-orange fade-in-down">
           <Link href="/">
             <Image
               src="/logo v1.png"
@@ -99,7 +99,7 @@ const Header = () => {
             />
           </Link>
           <div className="flex gap-x-5 items-center">
-            <FaBell className="text-xl" />
+            <FaBell className="text-xl text-fancy-orange-500" />
             <div className="dropdown dropdown-end">
               <div tabIndex={0} role="button" className="w-10">
                 <Image
@@ -112,16 +112,16 @@ const Header = () => {
               </div>
               <ul
                 tabIndex={0}
-                className="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52"
+                className="dropdown-content z-[1] menu p-2 shadow-fancy-orange-lg bg-white rounded-box w-52"
               >
                 <li>
-                  <Link href="/admin">Dashboard</Link>
+                  <Link href="/admin" className="hover:bg-fancy-orange-50">Dashboard</Link>
                 </li>
                 <li>
-                  <a>Profile</a>
+                  <a className="hover:bg-fancy-orange-50">Profile</a>
                 </li>
                 <li onClick={handleLogout}>
-                  <a href="#">Logout</a>
+                  <a href="#" className="hover:bg-fancy-orange-50">Logout</a>
                 </li>
               </ul>
             </div>

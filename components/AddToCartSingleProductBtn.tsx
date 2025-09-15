@@ -34,7 +34,7 @@ const AddToCartSingleProductBtn = ({ product, quantityCount } : SingleProductBtn
   return (
     <button
       onClick={handleAddToCart}
-      className="btn w-[200px] text-lg border border-gray-300 border-1 font-normal bg-white text-blue-500 hover:bg-blue-500 hover:text-white hover:border-blue-500 hover:scale-110 transition-all uppercase ease-in max-[500px]:w-full"
+      className="btn w-[200px] text-lg border border-fancy-orange-300 border-1 font-normal bg-white text-fancy-orange-600 hover:bg-gradient-to-r hover:from-fancy-orange-500 hover:to-fancy-orange-600 hover:text-white hover:border-fancy-orange-500 hover:scale-110 transition-all uppercase ease-in shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 max-[500px]:w-full"
     >
       Add to cart
     </button>

@@ -3,10 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "npm run clear-cache && next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "clear-cache": "node scripts/clear-cache.mjs",
+    "clear-webpack-cache": "node scripts/clear-webpack-cache.mjs",
+    "dev:clean": "npm run clear-cache && next dev",
+    "create-admin": "node createAdminUser.js"
   },
   "dependencies": {
     "@headlessui/react": "^1.7.18",

@@ -36,7 +36,7 @@ const BuyNowSingleProductBtn = ({
   return (
     <button
       onClick={handleAddToCart}
-      className="btn w-[200px] text-lg border border-blue-500 hover:border-blue-500 border-1 font-normal bg-blue-500 text-white hover:bg-white hover:scale-110 hover:text-blue-500 transition-all uppercase ease-in max-[500px]:w-full"
+      className="btn w-[200px] text-lg border border-fancy-orange-500 hover:border-fancy-orange-500 border-1 font-normal bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 text-white hover:bg-white hover:scale-110 hover:text-fancy-orange-500 transition-all uppercase ease-in shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 max-[500px]:w-full"
     >
       Buy Now
     </button>

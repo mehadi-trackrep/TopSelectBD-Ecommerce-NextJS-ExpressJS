@@ -1,4 +1,38 @@
-<h1>Electronics eCommerce Shop With Admin Dashboard in Next.js and Node.js</h1>
+<h2>Admin Dashboard Access</h2>
+<p>The application includes a fully functional admin dashboard available at <code>/admin</code> route. However, you'll need to create an admin user first to access it.</p>
+
+<h3>Creating an Admin User</h3>
+<p>To create an admin user, you can use the provided script:</p>
+
+```
+npm run create-admin
+```
+
+<p>This will create an admin user with the following default credentials:</p>
+<ul>
+  <li><strong>Email:</strong> admin@example.com</li>
+  <li><strong>Password:</strong> AdminPass123!</li>
+</ul>
+
+<p><strong>Important:</strong> Remember to change the default password after logging in for the first time!</p>
+
+<h3>Accessing the Admin Dashboard</h3>
+<ol>
+  <li>Run the admin user creation script: <code>npm run create-admin</code></li>
+  <li>Start the development server: <code>npm run dev</code></li>
+  <li>Go to <a href="http://localhost:3000/login" target="_blank">http://localhost:3000/login</a></li>
+  <li>Enter the admin credentials</li>
+  <li>Access the admin dashboard at <a href="http://localhost:3000/admin" target="_blank">http://localhost:3000/admin</a></li>
+</ol>
+
+<h3>Admin Dashboard Features</h3>
+<p>The admin dashboard includes sections for:</p>
+<ul>
+  <li>Orders management</li>
+  <li>Users management</li>
+  <li>Products management</li>
+  <li>Categories management</li>
+</ul>
 
 <p><b>Electronics eCommerce shop with admin dashboard in Next.js and Node.js</b> is a <b>free eCommerce store</b> developed using Next.js, Node.js and MySQL. The application is completely built from scratch(custom design) and completely responsive.
 Singitronic is a modern online shop that specializes in selling all types of electronic products. The goal of the project is to create a modern web application <b>by following key stages in software engineering</b>. 
@@ -178,6 +212,32 @@ npm run dev
 ```
 
 <p>14. Open <a href="http://localhost:3000" target="_blank">http://localhost:3000</a> and see it live!</p>
+
+<h2>Automatic Cache Clearing Solution</h2>
+<p>If you encounter webpack caching errors like:</p>
+
+```
+[webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '.../project/.next/cache/webpack/...' -> '.../project/.next/cache/webpack/...'
+```
+
+<p>You can use our automatic cache clearing solution:</p>
+
+<h3>Usage</h3>
+<ul>
+  <li><code>npm run dev</code> - Now automatically clears the entire cache before starting the development server</li>
+  <li><code>npm run clear-cache</code> - Clears the entire Next.js cache manually</li>
+  <li><code>npm run clear-webpack-cache</code> - Attempts to clear only the webpack cache (may require manual intervention due to permissions)</li>
+  <li><code>npm run dev:clean</code> - Same as npm run dev (clears cache and starts development server)</li>
+</ul>
+
+<p>This solution automatically handles the webpack caching issue by removing the problematic cache files before starting the development server. The <code>npm run dev</code> command now automatically clears the cache before starting the server, preventing the webpack caching error from occurring.</p>
+
+<h3>Troubleshooting</h3>
+<p>If you see permission errors when clearing the cache, try one of these approaches:</p>
+<ul>
+  <li>Run <code>sudo npm run clear-cache</code> to run with elevated privileges</li>
+  <li>Manually delete the <code>.next</code> directory</li>
+</ul>
 
 
 <h2>Project screenshots</h2>

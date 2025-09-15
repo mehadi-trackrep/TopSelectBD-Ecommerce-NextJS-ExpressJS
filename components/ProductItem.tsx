@@ -22,7 +22,7 @@ const ProductItem = ({
   color: string;
 }) => {
   return (
-    <div className="flex flex-col items-center gap-y-2">
+    <div className="flex flex-col items-center gap-y-2 shadow-fancy-orange-lg rounded-lg p-4 bg-white transition-all duration-300 hover:shadow-fancy-orange-xl fade-in-up">
       <Link href={`/product/${product.slug}`}>
         <Image
           src={
@@ -42,7 +42,7 @@ const ProductItem = ({
         className={
           color === "black"
             ? `text-xl text-black font-normal mt-2 uppercase`
-            : `text-xl text-white font-normal mt-2 uppercase`
+            : `text-xl text-fancy-orange-700 font-normal mt-2 uppercase`
         }
       >
         {sanitize(product.title)}
@@ -50,8 +50,8 @@ const ProductItem = ({
       <p
         className={
           color === "black"
-            ? "text-lg text-black font-semibold"
-            : "text-lg text-white font-semibold"
+            ? "text-lg text-fancy-orange-600 font-semibold"
+            : "text-lg text-fancy-orange-600 font-semibold"
         }
       >
         ${product.price}
@@ -60,7 +60,7 @@ const ProductItem = ({
       <ProductItemRating productRating={product?.rating} />
       <Link
         href={`/product/${product?.slug}`}
-        className="block flex justify-center items-center w-full uppercase bg-white px-0 py-2 text-base border border-black border-gray-300 font-bold text-blue-600 shadow-sm hover:bg-black hover:bg-gray-100 focus:outline-none focus:ring-2"
+        className="block flex justify-center items-center w-full uppercase bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 px-0 py-2 text-base border border-fancy-orange-700 font-bold text-white shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-fancy-orange-300 focus:ring-opacity-50"
       >
         <p>View product</p>
       </Link>

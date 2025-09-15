@@ -32,7 +32,7 @@ const CustomButton = ({
   return (
     <button
       type={`${buttonType}`}
-      className={`${customWidth !== "no" && `w-${customWidth}`} uppercase bg-white px-${paddingX} py-${paddingY} text-${textSize} border border-black border-gray-300 font-bold text-blue-600 shadow-sm hover:bg-black hover:bg-gray-100 focus:outline-none focus:ring-2`}
+      className={`${customWidth !== "no" && `w-${customWidth}`} uppercase bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 px-${paddingX} py-${paddingY} text-${textSize} border border-fancy-orange-700 font-bold text-white shadow-fancy-orange-lg hover:shadow-fancy-orange-xl transform hover:-translate-y-0.5 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-fancy-orange-300 focus:ring-opacity-50`}
     >
       {text}
     </button>

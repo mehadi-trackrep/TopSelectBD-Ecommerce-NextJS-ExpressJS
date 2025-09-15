@@ -127,7 +127,7 @@ const DashboardCreateNewUser = () => {
         <div className="flex gap-x-2">
           <button
             type="button"
-            className="uppercase bg-blue-500 px-10 py-5 text-lg border border-black border-gray-300 font-bold text-white shadow-sm hover:bg-blue-600 hover:text-white focus:outline-none focus:ring-2"
+            className="uppercase bg-gradient-to-r from-fancy-orange-500 to-fancy-orange-600 px-10 py-5 text-lg border border-black border-gray-300 font-bold text-white shadow-fancy-orange-lg hover:shadow-fancy-orange-xl focus:outline-none focus:ring-2 transform hover:-translate-y-0.5 transition-all duration-300"
             onClick={addNewUser}
           >
             Create user
